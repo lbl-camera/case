@@ -54,6 +54,24 @@
     ]
   },
   {
+    "name": "Aleksandr Razumtcev",
+    "emails": [
+      "arazumtcev@lbl.gov"
+    ],
+    "institutions": [
+      "Lawrence Berkeley National Lab"
+    ]
+  },
+  {
+    "name": "Alex Tobias",
+    "emails": [
+      "atobias@mitre.org"
+    ],
+    "institutions": [
+      "MITRE Corporation"
+    ]
+  },
+  {
     "name": "Alexander Landauer",
     "emails": [
       "landauer@nist.gov"
@@ -96,6 +114,113 @@
     ],
     "institutions": [
       "Arizona State University"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "Amgen"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "Argonne National Laboratory"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "DESY, Uni Tübingen, DAPHNE"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "Heriot-Watt University"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "Lawrence Berkeley National Lab"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "Lawrence Berkeley National Lab"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "Lawrence Berkeley National Lab"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "MIT"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "Rutherford Appleton Laboratory"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "UC Berkeley"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "University of Colorado Boulder"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "University of Idaho"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "University of Washington"
+    ]
+  },
+  {
+    "name": "Anonymous",
+    "emails": [],
+    "institutions": [
+      "Universität Bayreuth"
+    ]
+  },
+  {
+    "name": "Antoine Islegen-Wojdyla",
+    "emails": [
+      "awojdyla@lbl.gov"
+    ],
+    "institutions": [
+      "Advanced Light Source, Lawrence Berkeley National Lab"
     ]
   },
   {
@@ -215,6 +340,15 @@
     ]
   },
   {
+    "name": "Brian Minevich",
+    "emails": [
+      "bminevich1@bnl.gov"
+    ],
+    "institutions": [
+      "Brookhaven National Lab"
+    ]
+  },
+  {
     "name": "Byung-Jun Yoon",
     "emails": [
       "bjyoon@tamu.edu"
@@ -233,12 +367,30 @@
     ]
   },
   {
+    "name": "Chaemin Bae",
+    "emails": [
+      "bcmchaem@kentech.ac.kr"
+    ],
+    "institutions": [
+      "Korea Institute of Energy Technology (KENTECH)"
+    ]
+  },
+  {
     "name": "Charles Andersen",
     "emails": [
       "candersen@anl.gov"
     ],
     "institutions": [
       "Argonne National Laboratory"
+    ]
+  },
+  {
+    "name": "Chris Anderson",
+    "emails": [
+      "chris.anderson@renphil.org"
+    ],
+    "institutions": [
+      "Renaissance Philanthropy"
     ]
   },
   {
@@ -287,21 +439,21 @@
     ]
   },
   {
-    "name": "Christopher Langmead",
-    "emails": [
-      "clangmea@amgen.com"
-    ],
-    "institutions": [
-      "Amgen"
-    ]
-  },
-  {
     "name": "Christopher Williams",
     "emails": [
       "christopher.williams@colorado.edu"
     ],
     "institutions": [
       "University of Colorado Boulder"
+    ]
+  },
+  {
+    "name": "Clara Tamura",
+    "emails": [
+      "clarant2@uw.edu"
+    ],
+    "institutions": [
+      "University of Washington"
     ]
   },
   {
@@ -370,21 +522,22 @@
     ]
   },
   {
-    "name": "Drew M. Glenna",
-    "emails": [
-      "glen3534@vandals.uidaho.edu"
-    ],
-    "institutions": [
-      "University of Idaho"
-    ]
-  },
-  {
     "name": "Dula Parkinson",
     "emails": [
       "dyparkinson@lbl.gov"
     ],
     "institutions": [
       "Lawrence Berkeley National Lab"
+    ]
+  },
+  {
+    "name": "Duncan Sutherland",
+    "emails": [
+      "duncan.sutherland@nist.gov",
+      "drs378@cornell.edu"
+    ],
+    "institutions": [
+      "National Institute of Standards and Technology"
     ]
   },
   {
@@ -421,6 +574,16 @@
     ],
     "institutions": [
       "UC Berkeley"
+    ]
+  },
+  {
+    "name": "Emmanuel Ekoi",
+    "emails": [
+      "emmanuel.ekoi@austin.utexas.edu",
+      "emmanueljekoi@gmail.com"
+    ],
+    "institutions": [
+      "University of Texas at Austin"
     ]
   },
   {
@@ -478,15 +641,6 @@
     ]
   },
   {
-    "name": "Eva M. Herzig",
-    "emails": [
-      "eva.herzig@uni-bayreuth.de"
-    ],
-    "institutions": [
-      "Universität Bayreuth"
-    ]
-  },
-  {
     "name": "Fang Lu",
     "emails": [
       "flu@bnl.gov"
@@ -526,6 +680,15 @@
     ]
   },
   {
+    "name": "Geonyeop Kim",
+    "emails": [
+      "whitepolarbear047@kentech.ac.kr"
+    ],
+    "institutions": [
+      "Korea Institute of Energy Technology (KENTECH)"
+    ]
+  },
+  {
     "name": "Gregory Doerk",
     "emails": [
       "gdoerk@bnl.gov"
@@ -544,21 +707,21 @@
     ]
   },
   {
-    "name": "Gyorgy Babnigg",
-    "emails": [
-      "gbabnigg@anl.gov"
-    ],
-    "institutions": [
-      "Argonne National Laboratory"
-    ]
-  },
-  {
     "name": "Haegyum Kim",
     "emails": [
       "haegyumkim@lbl.gov"
     ],
     "institutions": [
       "Lawrence Berkeley National Lab"
+    ]
+  },
+  {
+    "name": "Hannah Lu",
+    "emails": [
+      "hannah.lu@austin.utexas.edu"
+    ],
+    "institutions": [
+      "University of Texas at Austin"
     ]
   },
   {
@@ -661,12 +824,30 @@
     ]
   },
   {
+    "name": "Ilia Dorokhov",
+    "emails": [
+      "Ilia.Dorokhov@ctc-germany.org"
+    ],
+    "institutions": [
+      "Center for the Transformation of Chemistry"
+    ]
+  },
+  {
     "name": "Jacob Nye",
     "emails": [
       "jn2515@columbia.edu"
     ],
     "institutions": [
       "Columbia University"
+    ]
+  },
+  {
+    "name": "Jakob Zeitler",
+    "emails": [
+      "mail@jakob-zeitler.de"
+    ],
+    "institutions": [
+      "University College London"
     ]
   },
   {
@@ -706,6 +887,15 @@
     ]
   },
   {
+    "name": "Jarrod Barnes",
+    "emails": [
+      "jarrod@dynamicalsystems.ai"
+    ],
+    "institutions": [
+      "Dynamical Systems"
+    ]
+  },
+  {
     "name": "Jaydeep Bardhan",
     "emails": [
       "jaydeep.bardhan@pnnl.gov"
@@ -721,15 +911,6 @@
     ],
     "institutions": [
       "Lawrence Berkeley National Lab"
-    ]
-  },
-  {
-    "name": "Jeyan Thiyagalingam",
-    "emails": [
-      "t.jeyan@stfc.ac.uk"
-    ],
-    "institutions": [
-      "Rutherford Appleton Laboratory"
     ]
   },
   {
@@ -904,6 +1085,15 @@
     ]
   },
   {
+    "name": "Kristen Hallas",
+    "emails": [
+      "kristen.hallas01@utrgv.edu"
+    ],
+    "institutions": [
+      "University of Texas Rio Grande Valley"
+    ]
+  },
+  {
     "name": "Kristof Toth",
     "emails": [
       "kristof.toth@nist.gov"
@@ -919,6 +1109,15 @@
     ],
     "institutions": [
       "University at Buffalo"
+    ]
+  },
+  {
+    "name": "Le Vuong",
+    "emails": [
+      "le.ltvuong@gmail.com"
+    ],
+    "institutions": [
+      "University of California, Davis"
     ]
   },
   {
@@ -976,21 +1175,21 @@
     ]
   },
   {
-    "name": "Linus Pithan",
-    "emails": [
-      "linus.pithan@gmail.com"
-    ],
-    "institutions": [
-      "DESY, Uni Tübingen, DAPHNE"
-    ]
-  },
-  {
     "name": "Liu Shannan",
     "emails": [
       "shannan.liu@gmail.com"
     ],
     "institutions": [
       "University of California Los Angeles"
+    ]
+  },
+  {
+    "name": "Logan Augustine",
+    "emails": [
+      "laugustine@lanl.gov"
+    ],
+    "institutions": [
+      "Los Alamos National Laboratory"
     ]
   },
   {
@@ -1012,12 +1211,30 @@
     ]
   },
   {
+    "name": "Maciej Haranczyk",
+    "emails": [
+      "maciej.haranczyk@imdea.org"
+    ],
+    "institutions": [
+      "IMDEA Materials Institute"
+    ]
+  },
+  {
     "name": "Mahantesh M Halappanavar",
     "emails": [
       "hala@pnnl.gov"
     ],
     "institutions": [
       "Pacific Northwest National Laboratory"
+    ]
+  },
+  {
+    "name": "Mahshid Ahmadi",
+    "emails": [
+      "mahmadi3@utk.edu"
+    ],
+    "institutions": [
+      "University of Tennessee"
     ]
   },
   {
@@ -1105,6 +1322,15 @@
     ]
   },
   {
+    "name": "Martin Homec",
+    "emails": [
+      "martinhomec@gmail.com"
+    ],
+    "institutions": [
+      "Independent"
+    ]
+  },
+  {
     "name": "Maruti Kumar Mudunuru",
     "emails": [
       "maruti@pnnl.gov"
@@ -1120,6 +1346,24 @@
     ],
     "institutions": [
       "Brookhaven National Lab"
+    ]
+  },
+  {
+    "name": "Mason Sage",
+    "emails": [
+      "sage6@llnl.gov"
+    ],
+    "institutions": [
+      "Lawrence Livermore National Lab"
+    ]
+  },
+  {
+    "name": "Mathew Xie",
+    "emails": [
+      "math.ew@berkeley.edu"
+    ],
+    "institutions": [
+      "UC Berkeley"
     ]
   },
   {
@@ -1159,6 +1403,24 @@
     ]
   },
   {
+    "name": "Miguel Hernández del Valle",
+    "emails": [
+      "miguel.hernandez@imdea.org"
+    ],
+    "institutions": [
+      "IMDEA Materials Institute"
+    ]
+  },
+  {
+    "name": "Min Xu",
+    "emails": [
+      "xumin100@gmail.com"
+    ],
+    "institutions": [
+      "Carnegie Mellon University"
+    ]
+  },
+  {
     "name": "Minjoon Kouh",
     "emails": [
       "mkouh@drew.edu"
@@ -1174,6 +1436,15 @@
     ],
     "institutions": [
       "Carnegie Mellon University"
+    ]
+  },
+  {
+    "name": "Muhammad Amjad Noor",
+    "emails": [
+      "cutiamjad@gmail.com"
+    ],
+    "institutions": [
+      "Activate Berkeley"
     ]
   },
   {
@@ -1339,6 +1610,15 @@
     ]
   },
   {
+    "name": "Oluwamayowa Amusat",
+    "emails": [
+      "ooamusat@lbl.gov"
+    ],
+    "institutions": [
+      "Lawrence Berkeley National Lab"
+    ]
+  },
+  {
     "name": "Omer Subasi",
     "emails": [
       "omer.subasi@pnnl.gov"
@@ -1372,6 +1652,15 @@
     ],
     "institutions": [
       "Amazon"
+    ]
+  },
+  {
+    "name": "Paulina Rybak",
+    "emails": [
+      "paulinsky.work@gmail.com"
+    ],
+    "institutions": [
+      "Brookhaven National Laboratory"
     ]
   },
   {
@@ -1528,6 +1817,15 @@
     ]
   },
   {
+    "name": "Roberto Herrera",
+    "emails": [
+      "rdhc54@umsystem.edu"
+    ],
+    "institutions": [
+      "University of Missouri Research Reactor"
+    ]
+  },
+  {
     "name": "Roger Ghanem",
     "emails": [
       "ghanem@usc.edu"
@@ -1564,12 +1862,12 @@
     ]
   },
   {
-    "name": "Ronald J Pandolfi",
+    "name": "Ryan Lewis",
     "emails": [
-      "ronpandolfi@lbl.gov"
+      "ryan.lewis@anl.gov"
     ],
     "institutions": [
-      "Lawrence Berkeley National Lab"
+      "Argonne National Laboratory"
     ]
   },
   {
@@ -1600,12 +1898,30 @@
     ]
   },
   {
+    "name": "Scott Classen",
+    "emails": [
+      "sclassen@lbl.gov"
+    ],
+    "institutions": [
+      "Lawrence Berkeley National Lab"
+    ]
+  },
+  {
     "name": "Shakti Prasad Padhy",
     "emails": [
       "shaktipr001@e.ntu.edu.sg"
     ],
     "institutions": [
       "Nanyang Technological University"
+    ]
+  },
+  {
+    "name": "Sharif Ahmed",
+    "emails": [
+      "sharif.ahmed@diamond.ac.uk"
+    ],
+    "institutions": [
+      "Diamond Light Source"
     ]
   },
   {
@@ -1636,6 +1952,15 @@
     ]
   },
   {
+    "name": "Sina Barazandeh",
+    "emails": [
+      "sbarazan@andrew.cmu.edu"
+    ],
+    "institutions": [
+      "Carnegie Mellon University"
+    ]
+  },
+  {
     "name": "Sonja Glavaski",
     "emails": [
       "sonja.glavaski@pnnl.gov"
@@ -1651,6 +1976,15 @@
     ],
     "institutions": [
       "LBNL"
+    ]
+  },
+  {
+    "name": "Stefan Kowarik",
+    "emails": [
+      "stefan.kowarik@uni-graz.at"
+    ],
+    "institutions": [
+      "University of Graz"
     ]
   },
   {
@@ -1780,6 +2114,15 @@
     ]
   },
   {
+    "name": "Tim Kodalle",
+    "emails": [
+      "timkodalle@lbl.gov"
+    ],
+    "institutions": [
+      "Lawrence Berkeley National Lab"
+    ]
+  },
+  {
     "name": "Tim Snow",
     "emails": [
       "tim.snow@diamond.ac.uk"
@@ -1861,6 +2204,15 @@
     ]
   },
   {
+    "name": "Victoria Moore",
+    "emails": [
+      "victoriamoore@lbl.gov"
+    ],
+    "institutions": [
+      "Advanced Light Source, Lawrence Berkeley National Lab"
+    ]
+  },
+  {
     "name": "Vikas Varshney",
     "emails": [
       "vikas.varshney.2@us.af.mil"
@@ -1915,6 +2267,24 @@
     ]
   },
   {
+    "name": "William Smith",
+    "emails": [
+      "william.smith@helmholtz-berlin.de"
+    ],
+    "institutions": [
+      "Helmholtz-Zentrum Berlin"
+    ]
+  },
+  {
+    "name": "Xiangyu Yin",
+    "emails": [
+      "xyin@anl.gov"
+    ],
+    "institutions": [
+      "Argonne National Laboratory"
+    ]
+  },
+  {
     "name": "Xiaoning Qi",
     "emails": [
       "xiaoning.qi@ndsu.edu"
@@ -1939,6 +2309,24 @@
     ],
     "institutions": [
       "Colorado University Boulder"
+    ]
+  },
+  {
+    "name": "Xingchi Liu",
+    "emails": [
+      "xingchi.liu@stfc.ac.uk"
+    ],
+    "institutions": [
+      "Science and Technology Facilities Council"
+    ]
+  },
+  {
+    "name": "Xuan Cao",
+    "emails": [
+      "caoxuan8872@gmail.com"
+    ],
+    "institutions": [
+      "Lawrence Berkeley National Lab"
     ]
   },
   {
@@ -2020,15 +2408,6 @@
     ],
     "institutions": [
       "University of Toronto"
-    ]
-  },
-  {
-    "name": "Zhichu Ren",
-    "emails": [
-      "zc_ren@mit.edu"
-    ],
-    "institutions": [
-      "MIT"
     ]
   },
   {
